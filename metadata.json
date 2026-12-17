@@ -1,0 +1,6 @@
+{
+  "name": "SkyBeat",
+  "description": "Offline Android music player in Sky Blue, White, and Red with name and duration sorting, sleep timer, dark mode, and exact playback position resumption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
